@@ -1,5 +1,5 @@
 # electrical-engineering-projects
-eering-projects Description My Electrical Engineering, Electronics, Robotics and Embedded Systems Projects
+Engineering-projects Description My Electrical Engineering, Electronics, Robotics and Embedded Systems Projects
 Electrical Engineering Projects
 
 Welcome to my engineering portfolio!
@@ -28,4 +28,4 @@ Goals
 
 Contact
 
-- LinkedIn: "My LinkedIn Profile" (YOUR_LINKEDIN_URL)
+- LinkedIn: https://www.linkedin.com/in/mahgol-kakestani-shahri-485493452?utm_source=share_via&utm_content=profile&utm_medium=member_android
